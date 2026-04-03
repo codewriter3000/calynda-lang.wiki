@@ -8,7 +8,7 @@ The `portable-v1` bytecode is a **compiled bytecode format**, not an interpreter
 
 **Key principle**: There is no AST/HIR/MIR interpreter. Execution must be compiled to either native code or bytecode.
 
-**Design document**: [bytecode_isa.md](../bytecode_isa.md)
+**Design document**: [bytecode_isa.md](../blob/master/bytecode_isa.md)
 
 ---
 
