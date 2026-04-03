@@ -294,9 +294,9 @@ Planned for future releases:
 
 ## See Also
 
-- **[Getting Started](Getting-Started.md)** — Installation and first program
-- **[Language Guide](Language-Guide.md)** — Calynda language reference
-- **[Compiler Architecture](Compiler-Architecture.md)** — Internals
+- **[Getting Started](Getting-Started)** — Installation and first program
+- **[Language Guide](Language-Guide)** — Calynda language reference
+- **[Compiler Architecture](Compiler-Architecture)** — Internals
 
 ---
 
