@@ -4,11 +4,11 @@ Calynda is a **compiled functional systems programming language** designed to br
 
 ## Quick Links
 
-- **[Getting Started](Getting-Started.md)** - Install Calynda and write your first program
-- **[Language Guide](Language-Guide.md)** - Learn the Calynda language
-- **[Compiler Architecture](Compiler-Architecture.md)** - Understand the compilation pipeline
-- **[CLI Reference](CLI-Reference.md)** - Command-line tool documentation
-- **[Runtime System](Runtime-System.md)** - How Calynda's runtime works
+- **[Getting Started](Getting-Started)** - Install Calynda and write your first program
+- **[Language Guide](Language-Guide)** - Learn the Calynda language
+- **[Compiler Architecture](Compiler-Architecture)** - Understand the compilation pipeline
+- **[CLI Reference](CLI-Reference)** - Command-line tool documentation
+- **[Runtime System](Runtime-System)** - How Calynda's runtime works
 
 ## What is Calynda?
 
