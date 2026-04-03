@@ -22,7 +22,7 @@ Calynda is a compiled language that combines:
 
 ## Current Status
 
-**Version 0.2.0** (April 2026) is the first public release featuring:
+**Version 0.1.0** (April 2026) is the first public release featuring:
 
 - ✅ End-to-end native compilation for Linux x86_64
 - ✅ Portable bytecode emission (portable-v1)
