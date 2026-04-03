@@ -393,9 +393,9 @@ calynda bytecode program.cal
 
 ## See Also
 
-- **[Compiler Architecture](Compiler-Architecture.md)** — Bytecode in the pipeline
-- **[Runtime System](Runtime-System.md)** — Runtime helpers called by bytecode
-- **[Backend Strategy](.backend_strategy.md)** — Design rationale
+- **[Compiler Architecture](Compiler-Architecture)** — Bytecode in the pipeline
+- **[Runtime System](Runtime-System)** — Runtime helpers called by bytecode
+- **[Backend Strategy](.backend_strategy)** — Design rationale
 
 ---
 
