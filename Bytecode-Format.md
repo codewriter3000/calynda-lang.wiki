@@ -353,7 +353,7 @@ A future bytecode executor will:
 
 ## Emission
 
-**Source**: [src/bytecode.c](.bytecode.c), [src/emit_bytecode.c](.emit_bytecode.c)
+**Source**: [blob/master/compiler/src/bytecode.c](.bytecode.c), [blob/master/compiler/src/emit_bytecode.c](.emit_bytecode.c)
 
 **CLI Command**:
 
