@@ -180,4 +180,4 @@ Shows the portable bytecode representation.
 
 ---
 
-*Last updated: April 2026 (v0.2.0)*
+*Last updated: April 2026 (v0.1.0)*
